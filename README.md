@@ -1,6 +1,6 @@
 # Online Voting Management System
 
-A Java desktop voting system built with Swing, JDBC, and MySQL. The project includes admin, candidate, and voter portals, election setup, candidate approval, vote counting, and sample SQL scripts.
+A Java desktop voting system built with javafx, JDBC, and MySQL. The project includes admin, candidate, and voter portals, election setup, candidate approval, vote counting, and sample SQL scripts.
 
 ## Download the complete Eclipse project
 
