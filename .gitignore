@@ -1,0 +1,5 @@
+/target/
+/bin/
+/db.properties
+*.log
+.DS_Store
